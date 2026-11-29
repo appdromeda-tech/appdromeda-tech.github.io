@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0d1f">
+<title>Calm Tune support</title>
+<!-- Published at https://appdromeda.com/calmtune/support/ (appdromeda-tech.github.io repo, calmtune/support/index.html). -->
+<style>
+:root{--bg:#0b0d1f;--card:#151936;--text:#e1e3f2;--mute:#8d93b8;--gold:#d4ae52;--line:#2a3066}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#0b0d1f;padding:8px 12px}
+.skip:focus{left:16px;top:8px;z-index:10}
+main,header,footer{max-width:720px;margin:0 auto;padding:0 16px}
+header{padding-top:28px}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 4px}
+h1 span{color:var(--gold)}
+h2{font-size:1.2rem;margin:0 0 8px;color:var(--gold)}
+p,ul{margin:0 0 12px}
+ul{padding-left:1.2em}
+li{margin-bottom:6px}
+.meta{color:var(--mute);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+.card>:last-child{margin-bottom:0}
+a{color:var(--gold)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+.todo{border:1px dashed var(--gold);color:var(--gold);border-radius:6px;padding:0 4px}
+details{margin:0 0 10px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details p{margin:4px 0 0}
+footer{padding-top:8px;padding-bottom:32px;color:var(--mute);font-size:.875rem;text-align:center}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<h1>Calm <span>Tune</span> support</h1>
+<p class="meta">Help with the Calm Tune app for iPhone and Android.</p>
+</header>
+<main id="main">
+<section class="card" aria-labelledby="h-what">
+<h2 id="h-what">What Calm Tune does</h2>
+<p>Calm Tune is a free sound mixer to help you relax, wind down and focus. You can start from Sleep, Relax or Study, or switch on your own mix of tones, noise, rain, ocean and wind. A timer fades the sound out slowly. Every sound is generated live on your phone, so the app works offline and needs no account.</p>
+</section>
+
+<section class="card" aria-labelledby="h-faq">
+<h2 id="h-faq">Questions and answers</h2>
+
+<details>
+<summary>I hear no sound on my iPhone</summary>
+<p>Check these in order: turn the volume up with the side buttons, check that your phone is not connected to a Bluetooth speaker or headphones you are not wearing, and make sure at least one card is switched on (it shows a gold border). Calm Tune plays even when the silent switch is on. If it still stays quiet, close the app fully and open it again.</p>
+</details>
+
+<details>
+<summary>The low tones are very quiet or missing</summary>
+<p>Phone speakers barely play tones under about 150 Hz, which includes the 55 and 89 Hz tones and some ladder tones at a low base pitch. Use headphones or a larger speaker, or raise the base pitch. Keep the volume low.</p>
+</details>
+
+<details>
+<summary>The sound stops when my Android phone is locked</summary>
+<p>Some Android phones limit apps that run in the background to save battery. If Calm Tune stops after you lock the screen, try these steps. The exact names differ by brand:</p>
+<ul>
+<li>Open Settings, Apps, Calm Tune, Battery, and choose Unrestricted or "Don't optimize".</li>
+<li>On some phones (for example Samsung or Xiaomi), also look for a setting called "Sleeping apps", "Put unused apps to sleep", "Autostart" or "Background activity", and make sure Calm Tune is not on the list.</li>
+<li>Allow notifications for Calm Tune. The app shows a small media notification while it plays, and Android 13 and above need permission to show it.</li>
+</ul>
+<p>The website dontkillmyapp.com lists steps for many phone brands.</p>
+</details>
+
+<details>
+<summary>How does the timer work?</summary>
+<p>Choose Off, 15 min, 30 min, 1 hr or 90 min. The screen shows "Fades out in" with a countdown. At zero, the sound fades out over about 8 seconds and stops, and the timer goes back to Off. The timer keeps running when the screen is locked. Tapping Stop all also cancels the timer.</p>
+</details>
+
+<details>
+<summary>What is Night mode?</summary>
+<p>Night mode switches the app to a dimmer, warmer set of colors that is easier on the eyes in a dark room. Use the Night mode button at the top right. The app remembers your choice the next time you open it.</p>
+</details>
+
+<details>
+<summary>Does the app collect my data?</summary>
+<p>No. There are no accounts, no analytics and no tracking. Read the <a href="https://appdromeda.com/calmtune/privacy/">privacy policy</a>.</p>
+</details>
+
+<details>
+<summary>Is it safe to use all night?</summary>
+<p>Keep the volume low, and place the phone or speaker across the room. Do not use Calm Tune in a way that blocks sounds you need to hear, such as alarms or traffic. Calm Tune is a comfort tool, not medical advice. If you have trouble sleeping or hearing, talk to a doctor.</p>
+</details>
+</section>
+
+<section class="card" aria-labelledby="h-contact">
+<h2 id="h-contact">Contact us</h2>
+<p>Email <a href="mailto:support@appdromeda.com">support@appdromeda.com</a>. Please include your phone model, its system version and what happened.</p>
+</section>
+</main>
+<footer>
+<p>Calm Tune is a product of <a href="https://appdromeda.com" target="_blank" rel="noopener">Appdromeda</a>. <a href="https://appdromeda.com/calmtune/privacy/">Privacy policy</a></p>
+</footer>
+</body>
+</html>

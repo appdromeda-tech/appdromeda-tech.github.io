@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0d1f">
+<title>Calm Tune: calm tones and soft noise</title>
+<meta name="description" content="Calm Tune is a free sound mixer for iPhone and Android. Layer calm tones and soft noise, set a timer with a slow fade-out, and let it play with the screen locked.">
+<meta property="og:title" content="Calm Tune">
+<meta property="og:description" content="A free sound mixer for relaxing, winding down and focus. Works offline, no account.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://appdromeda.com/calmtune/">
+<meta property="og:image" content="https://appdromeda.com/calmtune/img/d1.jpg">
+<link rel="canonical" href="https://appdromeda.com/calmtune/">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<!-- Published at https://appdromeda.com/calmtune/ (appdromeda-tech.github.io repo, calmtune/index.html). -->
+<style>
+:root{--bg:#0b0d1f;--card:#151936;--text:#e1e3f2;--mute:#8d93b8;--gold:#d4ae52;--line:#2a3066}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#0b0d1f;padding:8px 12px}
+.skip:focus{left:16px;top:8px;z-index:10}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+nav{padding:20px 0 0;font-size:.875rem}
+nav a{color:var(--mute);text-decoration:none}
+nav a:hover{color:var(--text)}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:40px 0 32px}
+.hero img{width:96px;height:96px;border-radius:22px;border:1px solid var(--line)}
+h1{font-size:2.25rem;line-height:1.15;margin:20px 0 8px}
+h1 span{color:var(--gold)}
+.lead{color:var(--mute);font-size:1.125rem;max-width:560px;margin:0 0 24px}
+.stores{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none}
+.btn.primary{background:var(--gold);color:#0b0d1f}
+.btn.ghost{border:1px solid var(--gold);color:var(--gold)}
+.btn:hover{filter:brightness(1.08)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 0 20px;margin:0 -16px;padding-left:16px;padding-right:16px}
+.shots img{flex:0 0 auto;width:min(62vw,220px);height:auto;border-radius:16px;border:1px solid var(--line);scroll-snap-align:center}
+@media (min-width:960px){.shots{justify-content:center;overflow:visible}}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:24px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+h2{font-size:1.05rem;margin:0 0 6px;color:var(--gold)}
+.card p{margin:0;color:var(--text)}
+.note{color:var(--mute);font-size:.9375rem;max-width:720px;margin:0 auto 24px;text-align:center}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin:8px 0 0}
+.links a{color:var(--gold)}
+footer{padding:28px 0 36px;color:var(--mute);font-size:.875rem;text-align:center}
+footer a{color:var(--mute)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<nav><a href="https://appdromeda.com/">&larr; Appdromeda</a></nav>
+<main id="main">
+<section class="hero">
+<img src="img/icon.png" alt="Calm Tune app icon" width="96" height="96">
+<h1>Calm <span>Tune</span></h1>
+<p class="lead">A free sound mixer to help you relax, wind down and focus. Layer calm tones and soft noise, and let it play with the screen locked.</p>
+<div class="stores">
+<a class="btn primary" href="https://apps.apple.com/app/calm-tune/id6840501359">Download on the App Store</a>
+<a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.appdromeda.calmtune.droid">Get it on Google Play</a>
+</div>
+</section>
+
+<div class="shots" aria-label="Screenshots">
+<img src="img/d1.jpg" alt="Calm Tune with the Sleep quick start playing" width="540" height="1173" loading="lazy">
+<img src="img/d2.jpg" alt="Quick starts for Sleep, Relax and Study" width="540" height="1173" loading="lazy">
+<img src="img/d5.jpg" alt="Timer counting down with sounds playing" width="540" height="1173" loading="lazy">
+<img src="img/n1.jpg" alt="Calm Tune in Night mode" width="540" height="1173" loading="lazy">
+</div>
+
+<section class="features" aria-label="Features">
+<div class="card"><h2>Quick starts</h2><p>Tap Sleep, Relax or Study to start a ready-made mix, then adjust it to taste.</p></div>
+<div class="card"><h2>Your own mix</h2><p>Combine calm tones, white, pink and brown noise, rain, ocean and wind, each with its own volume.</p></div>
+<div class="card"><h2>Slow fade-out timer</h2><p>Choose 15 minutes to 90 minutes. The sound fades out gently instead of stopping suddenly.</p></div>
+<div class="card"><h2>Plays when locked</h2><p>Keeps playing with the screen off, with play and pause on the lock screen.</p></div>
+<div class="card"><h2>Works offline</h2><p>Every sound is generated live on your phone. Nothing to download and no account.</p></div>
+<div class="card"><h2>Night mode</h2><p>A dimmer, warmer look that is easier on the eyes in a dark room.</p></div>
+</section>
+
+<p class="note">Calm Tune is free and supported by a small banner ad. It is a comfort tool, not a medical device.</p>
+<p class="links"><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="mailto:support@appdromeda.com">support@appdromeda.com</a></p>
+</main>
+<footer>&copy; 2026 <a href="https://appdromeda.com/">Appdromeda Technologies Inc.</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0d1f">
+<title>Rep Rest Repeat support</title>
+<!-- Published at https://appdromeda.com/rep-rest-repeat/support/ (appdromeda-tech.github.io repo, rep-rest-repeat/support/index.html). -->
+<style>
+:root{--bg:#0b0d1f;--card:#151936;--text:#e1e3f2;--mute:#8d93b8;--gold:#d4ae52;--line:#2a3066}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#0b0d1f;padding:8px 12px}
+.skip:focus{left:16px;top:8px;z-index:10}
+main,header,footer{max-width:720px;margin:0 auto;padding:0 16px}
+header{padding-top:28px}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 4px}
+h1 span{color:var(--gold)}
+h2{font-size:1.2rem;margin:0 0 8px;color:var(--gold)}
+p,ul{margin:0 0 12px}
+ul{padding-left:1.2em}
+li{margin-bottom:6px}
+.meta{color:var(--mute);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+.card>:last-child{margin-bottom:0}
+a{color:var(--gold)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+.todo{border:1px dashed var(--gold);color:var(--gold);border-radius:6px;padding:0 4px}
+details{margin:0 0 10px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details p{margin:4px 0 0}
+footer{padding-top:8px;padding-bottom:32px;color:var(--mute);font-size:.875rem;text-align:center}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<h1>Rep Rest <span>Repeat</span> support</h1>
+<p class="meta">Help with the Rep Rest Repeat app for iPhone and Android.</p>
+</header>
+<main id="main">
+<section class="card" aria-labelledby="h-what">
+<h2 id="h-what">What Rep Rest Repeat does</h2>
+<p>Rep Rest Repeat is an interval and gym timer. Pick a preset, check the times, press Start. It has presets for Tabata, HIIT, circuits, EMOM, AMRAP, boxing and MMA, BJJ rolling, strength rest and sets and reps. Big countdown numbers, loud beeps and spoken voice cues tell you when to work and when to rest. It works offline and needs no account.</p>
+</section>
+
+<section class="card" aria-labelledby="h-faq">
+<h2 id="h-faq">Questions and answers</h2>
+
+<details>
+<summary>I hear no beeps or voice cues</summary>
+<p>Check these in order:</p>
+<ul>
+<li>Open Settings in the app and make sure Sound cues is on. For spoken prompts, Voice cues must be on as well; voice only plays when Sound cues is on.</li>
+<li>Check the sound button on the workout screen, which turns cues on and off during a workout.</li>
+<li>Turn the volume up with the side buttons.</li>
+<li>On iPhone, beeps and voice cues play even when the ring/silent switch is set to silent, so the volume is the thing to check.</li>
+<li>On Android, check that the phone is not set to silent, vibrate or Do Not Disturb.</li>
+</ul>
+<p>If you hear beeps but no voice, see the next question.</p>
+</details>
+
+<details>
+<summary>How do voice cues work? Can I change the voice?</summary>
+<p>Voice cues ("Round 3", "Last round", "Rest", "Ten seconds", "One minute", "Workout complete") are spoken by your phone's built-in text-to-speech engine. Nothing is recorded, and nothing is sent anywhere. If you hear no voice, or want a different one, check the speech settings on your phone. The exact names differ by phone and system version:</p>
+<ul>
+<li>iPhone: open Settings, Accessibility, Spoken Content, Voices. Choose your language, then download or pick a voice.</li>
+<li>Android: open Settings and search for "Text-to-speech output" (often under System, Languages and input, or Accessibility). Choose a preferred engine, such as Speech Services by Google, and install the voice data for your language.</li>
+</ul>
+<p>You can turn voice cues off in Settings and keep the beeps.</p>
+</details>
+
+<details>
+<summary>Do cues keep playing when my phone is locked?</summary>
+<p>Yes. While a workout is running (not paused) and Sound cues is on, beeps and voice cues keep playing with the phone locked or another app open. Your music keeps playing too. On Android you will see a "Workout in progress" notification while this happens.</p>
+<p>Some Android phones limit apps that run in the background to save battery, and this can stop the cues. If that happens, try these steps. The exact names differ by brand:</p>
+<ul>
+<li>Open Settings, Apps, Rep Rest Repeat, Battery, and choose Unrestricted or "Don't optimize".</li>
+<li>On some phones (for example Samsung or Xiaomi), also look for a setting called "Sleeping apps", "Put unused apps to sleep", "Autostart" or "Background activity", and make sure Rep Rest Repeat is not on the list.</li>
+</ul>
+<p>The website dontkillmyapp.com lists steps for many phone brands.</p>
+</details>
+
+<details>
+<summary>What are the notifications for?</summary>
+<p>Rep Rest Repeat asks to show notifications the first time you start a workout. When the cues cannot play in the background, for example with Sound cues off, the app uses notifications to tell you when a round, rest or set ends. They are created on your phone and are not sent through any server. A paused workout sends no notifications.</p>
+<p>If you said no at first, the app does not ask again. You can turn notifications on for Rep Rest Repeat in your phone's Settings, under Notifications (iPhone) or Apps (Android). On some Android phones, notifications can arrive a little late unless "Alarms and reminders" is allowed for the app in Settings.</p>
+</details>
+
+<details>
+<summary>Do I need an account or an internet connection?</summary>
+<p>No. There are no accounts, and the app works entirely offline. Your workout settings and app settings stay on your phone. Uninstalling the app removes all of its data. Read the <a href="https://appdromeda.com/rep-rest-repeat/privacy/">privacy policy</a>.</p>
+</details>
+</section>
+
+<section class="card" aria-labelledby="h-contact">
+<h2 id="h-contact">Contact us</h2>
+<p>Email <a href="mailto:support@appdromeda.com">support@appdromeda.com</a>. Please include your phone model, its system version and what happened.</p>
+</section>
+</main>
+<footer>
+<p>Rep Rest Repeat is a product of <a href="https://appdromeda.com" target="_blank" rel="noopener">Appdromeda</a>. <a href="https://appdromeda.com/rep-rest-repeat/privacy/">Privacy policy</a></p>
+</footer>
+</body>
+</html>

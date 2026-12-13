@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3efe6">
+<title>Yukei support</title>
+<!-- Published at https://appdromeda.com/yukei/support/ (appdromeda-tech.github.io repo, yukei/support/index.html). -->
+<style>
+:root{--bg:#f3efe6;--card:#faf7f0;--text:#1f1c17;--mute:#6f675b;--seal:#b5372a;--line:#e0d9cb}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--card:#211e18;--text:#ece6d8;--mute:#a59c8b;--seal:#e0634f;--line:#38332a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Songti SC","Noto Serif CJK SC",serif}
+.skip{position:absolute;left:-999px;top:0;background:var(--seal);color:#fff;padding:8px 12px}
+.skip:focus{left:16px;top:8px;z-index:10}
+main,header,footer{max-width:720px;margin:0 auto;padding:0 18px}
+header{padding-top:32px}
+.brand{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+.seal{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;background:var(--seal);color:#fff;font-size:15px;line-height:1.05;font-family:"Hiragino Mincho ProN","Songti TC","Noto Serif CJK TC",serif}
+.word{font-size:1.5rem;font-weight:700;letter-spacing:.01em}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 4px}
+h2{font-size:1.15rem;margin:0 0 8px}
+h2::after{content:"";display:block;width:28px;height:3px;border-radius:2px;background:var(--seal);margin-top:6px;opacity:.85}
+p,ul{margin:0 0 12px}
+ul{padding-left:1.2em}
+li{margin-bottom:6px}
+.meta{color:var(--mute);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:0 0 14px}
+.card>:last-child{margin-bottom:0}
+a{color:var(--seal)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--seal);outline-offset:2px;border-radius:4px}
+details{border-top:1px solid var(--line);padding:2px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details p,details ul{margin:2px 0 12px}
+q{font-style:italic}
+footer{padding-top:8px;padding-bottom:36px;color:var(--mute);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="brand"><span class="seal" aria-hidden="true"><span>如</span><span>期</span></span><span class="word">Yukei</span></div>
+<h1>Support</h1>
+<p class="meta">Help with Yukei: Bills on Time for iPhone.</p>
+</header>
+<main id="main">
+<section class="card" aria-labelledby="h-what">
+<h2 id="h-what">What Yukei does</h2>
+<p>Yukei (如期) is Cantonese for "as scheduled", because bills should be paid on time, every time. Add each bill once with its amount, due date and how often it repeats, and choose when you want to be reminded. When you pay, mark it paid and Yukei moves it to the next due date. Your bills sync privately through your own iCloud.</p>
+</section>
+
+<section class="card" aria-labelledby="h-faq">
+<h2 id="h-faq">Questions and answers</h2>
+
+<details>
+<summary>My reminders are not arriving</summary>
+<p>Check these in order:</p>
+<ul>
+<li>Settings, Notifications, Yukei: Allow Notifications is on.</li>
+<li>A Focus (such as Sleep or Do Not Disturb) is not silencing Yukei at that time.</li>
+<li>Open the bill in Yukei and check its reminder days and time under "Remind me". Bills marked autopay still remind you, as a heads-up.</li>
+</ul>
+<p>Opening Yukei once refreshes all reminders. iPhone keeps a limited number of scheduled notifications per app, so Yukei schedules the nearest ones first and tops them up each time you open it.</p>
+</details>
+
+<details>
+<summary>Can each bill have different reminders?</summary>
+<p>Yes. In a bill, under "Remind me", pick any mix: 2 weeks, 1 week, 5, 3, 2 or 1 day before, and on the day, plus the time of day. New bills start with the defaults you set in Settings.</p>
+</details>
+
+<details>
+<summary>How do I mark a bill as paid, or undo it?</summary>
+<p>Open the bill and tap Mark as paid, use "Mark as paid" on a reminder notification, or tap the check on the medium widget. Yukei records the payment in the bill's history and moves the bill to its next due date. If you tapped it by mistake, tap Undo at the bottom of the screen right away.</p>
+</details>
+
+<details>
+<summary>The amount changes every month</summary>
+<p>Turn on "It changes each time". Yukei then shows the amount as an estimate (≈). You can also leave the amount empty, for example for a credit card statement you check each month. Edit the amount any time before you pay.</p>
+</details>
+
+<details>
+<summary>My bills are not syncing between devices</summary>
+<ul>
+<li>Both devices must be signed into the same Apple Account in Settings.</li>
+<li>In Settings, your name, iCloud, make sure iCloud is allowed for Yukei (under "Saved to iCloud" or "Apps Using iCloud").</li>
+<li>Sync needs an internet connection and can take a minute. Opening Yukei on each device helps it catch up.</li>
+<li>If your iCloud storage is full, sync pauses until there is space.</li>
+</ul>
+</details>
+
+<details>
+<summary>How do I add a widget?</summary>
+<p>Touch and hold an empty area of your Home Screen, tap Edit, then Add Widget, and search for Yukei. The small widget counts down to the next bill. The medium widget lists your next bills, each with a paid button. For the Lock Screen, touch and hold the Lock Screen, tap Customize, then Lock Screen, and add Yukei from the widget area.</p>
+</details>
+
+<details>
+<summary>Can I use Siri?</summary>
+<p>Yes. Try <q>What's due in Yukei</q>, <q>Add a bill to Yukei</q> or <q>Mark a bill paid in Yukei</q>. These actions are also in the Shortcuts app, so you can build your own automations.</p>
+</details>
+
+<details>
+<summary>How do I move my bills from another app?</summary>
+<p>Add them in Yukei, one at a time. It takes about 20 seconds a bill: the name, the next due date, how often it repeats and the amount. If you have a list in a spreadsheet, you can also email us and we will help.</p>
+</details>
+
+<details>
+<summary>How do I back up or export my bills?</summary>
+<p>In Settings, tap Export bills to save a file to Files, email it or AirDrop it. Import bills reads that file back, on this or another device. The file is plain JSON, so other apps and tools can read it.</p>
+</details>
+
+<details>
+<summary>Is Yukei available in Chinese?</summary>
+<p>Yes. Yukei follows your iPhone's language and supports English, Simplified Chinese and Traditional Chinese. To use a different language just for Yukei, open Settings, Apps, Yukei, Language.</p>
+</details>
+
+<details>
+<summary>Does Yukei collect my data?</summary>
+<p>No. There are no accounts, ads or analytics, and Yukei never connects to your bank. Your bills stay on your devices and in your private iCloud. Read the <a href="https://appdromeda.com/yukei/privacy/">privacy policy</a>.</p>
+</details>
+</section>
+
+<section class="card" aria-labelledby="h-contact">
+<h2 id="h-contact">Contact us</h2>
+<p>Email <a href="mailto:support@appdromeda.com">support@appdromeda.com</a>. Please include your iPhone model, its iOS version and what happened.</p>
+</section>
+</main>
+<footer>
+<p>Yukei (如期) is a product of <a href="https://appdromeda.com">Appdromeda</a>. <a href="https://appdromeda.com/yukei/privacy/">Privacy policy</a></p>
+</footer>
+</body>
+</html>

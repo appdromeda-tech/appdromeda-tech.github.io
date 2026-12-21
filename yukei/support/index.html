@@ -43,12 +43,12 @@ footer{padding-top:8px;padding-bottom:36px;color:var(--mute);font-size:.9rem;tex
 <header>
 <div class="brand"><span class="seal" aria-hidden="true"><span>如</span><span>期</span></span><span class="word">Yukei</span></div>
 <h1>Support</h1>
-<p class="meta">Help with Yukei: Bills on Time for iPhone.</p>
+<p class="meta">Help with Yukei: Bills on Time for iPhone and Android.</p>
 </header>
 <main id="main">
 <section class="card" aria-labelledby="h-what">
 <h2 id="h-what">What Yukei does</h2>
-<p>Yukei (如期) is Cantonese for "as scheduled", because bills should be paid on time, every time. Add each bill once with its amount, due date and how often it repeats, and choose when you want to be reminded. When you pay, mark it paid and Yukei moves it to the next due date. Your bills sync privately through your own iCloud.</p>
+<p>Yukei (如期) is Cantonese for "as scheduled", because bills should be paid on time, every time. Add each bill once with its amount, due date and how often it repeats, and choose when you want to be reminded. When you pay, mark it paid and Yukei moves it to the next due date. On iPhone your bills sync privately through your own iCloud. On Android they stay on your phone.</p>
 </section>
 
 <section class="card" aria-labelledby="h-faq">
@@ -58,11 +58,12 @@ footer{padding-top:8px;padding-bottom:36px;color:var(--mute);font-size:.9rem;tex
 <summary>My reminders are not arriving</summary>
 <p>Check these in order:</p>
 <ul>
-<li>Settings, Notifications, Yukei: Allow Notifications is on.</li>
+<li>Settings, Notifications, Yukei: Allow Notifications is on. On Android, open Settings, Apps, Yukei, Notifications and make sure they are on.</li>
 <li>A Focus (such as Sleep or Do Not Disturb) is not silencing Yukei at that time.</li>
+<li>On Android, battery saving can delay reminders. Turn on "Exact reminder times" in Yukei's Settings, and allow "Alarms &amp; reminders" for Yukei if Android asks.</li>
 <li>Open the bill in Yukei and check its reminder days and time under "Remind me". Bills marked autopay still remind you, as a heads-up.</li>
 </ul>
-<p>Opening Yukei once refreshes all reminders. iPhone keeps a limited number of scheduled notifications per app, so Yukei schedules the nearest ones first and tops them up each time you open it.</p>
+<p>Opening Yukei once refreshes all reminders. On Android, you can also tap Mark as paid on the notification itself. iPhone keeps a limited number of scheduled notifications per app, so Yukei schedules the nearest ones first and tops them up each time you open it.</p>
 </details>
 
 <details>
@@ -82,6 +83,8 @@ footer{padding-top:8px;padding-bottom:36px;color:var(--mute);font-size:.9rem;tex
 
 <details>
 <summary>My bills are not syncing between devices</summary>
+<p>On Android, Yukei does not sync. Your bills are stored on that phone. To move them to another phone, use Export bills in Settings, then Import bills on the other one (see below).</p>
+<p>On iPhone:</p>
 <ul>
 <li>Both devices must be signed into the same Apple Account in Settings.</li>
 <li>In Settings, your name, iCloud, make sure iCloud is allowed for Yukei (under "Saved to iCloud" or "Apps Using iCloud").</li>
@@ -92,12 +95,13 @@ footer{padding-top:8px;padding-bottom:36px;color:var(--mute);font-size:.9rem;tex
 
 <details>
 <summary>How do I add a widget?</summary>
-<p>Touch and hold an empty area of your Home Screen, tap Edit, then Add Widget, and search for Yukei. The small widget counts down to the next bill. The medium widget lists your next bills, each with a paid button. For the Lock Screen, touch and hold the Lock Screen, tap Customize, then Lock Screen, and add Yukei from the widget area.</p>
+<p>On Android, touch and hold an empty area of your home screen, tap Widgets, find Yukei and add the Next bill widget. Resize it: small counts down to the next bill, and wider shows your next bills, each with a check to mark it paid.</p>
+<p>On iPhone, touch and hold an empty area of your Home Screen, tap Edit, then Add Widget, and search for Yukei. The small widget counts down to the next bill. The medium widget lists your next bills, each with a paid button. For the Lock Screen, touch and hold the Lock Screen, tap Customize, then Lock Screen, and add Yukei from the widget area.</p>
 </details>
 
 <details>
 <summary>Can I use Siri?</summary>
-<p>Yes. Try <q>What's due in Yukei</q>, <q>Add a bill to Yukei</q> or <q>Mark a bill paid in Yukei</q>. These actions are also in the Shortcuts app, so you can build your own automations.</p>
+<p>On iPhone, yes (Siri is not part of Android). Try <q>What's due in Yukei</q>, <q>Add a bill to Yukei</q> or <q>Mark a bill paid in Yukei</q>. These actions are also in the Shortcuts app, so you can build your own automations.</p>
 </details>
 
 <details>
@@ -108,22 +112,28 @@ footer{padding-top:8px;padding-bottom:36px;color:var(--mute);font-size:.9rem;tex
 <details>
 <summary>How do I back up or export my bills?</summary>
 <p>In Settings, tap Export bills to save a file to Files, email it or AirDrop it. Import bills reads that file back, on this or another device. The file is plain JSON, so other apps and tools can read it.</p>
+<p>On Android, Export bills lets you save the file or share it, and Import bills reads it back. This is also how you move to a new phone, or bring your bills over from the iPhone app. If you have Android's backup turned on, your bills may also be restored from your Google account when you set up a new phone.</p>
+</details>
+
+<details>
+<summary>I bought Unlimited bills but it is not unlocked</summary>
+<p>Open Settings and tap Restore purchase. On Android, make sure you are signed into the Google account that bought it in the Play Store. On iPhone, use the same Apple Account. Purchases are per store: buying on iPhone does not unlock Android, and the other way round.</p>
 </details>
 
 <details>
 <summary>Is Yukei available in Chinese?</summary>
-<p>Yes. Yukei follows your iPhone's language and supports English, Simplified Chinese and Traditional Chinese. To use a different language just for Yukei, open Settings, Apps, Yukei, Language.</p>
+<p>Yes. Yukei follows your phone's language and supports English, German, Spanish, French, Japanese, Korean, Brazilian Portuguese, Simplified Chinese and Traditional Chinese. To use a different language just for Yukei, open Settings, Apps, Yukei, Language.</p>
 </details>
 
 <details>
 <summary>Does Yukei collect my data?</summary>
-<p>No. There are no accounts, ads or analytics, and Yukei never connects to your bank. Your bills stay on your devices and in your private iCloud. Read the <a href="https://appdromeda.com/yukei/privacy/">privacy policy</a>.</p>
+<p>No. There are no accounts, ads or analytics, and Yukei never connects to your bank. Your bills stay on your phone, and on iPhone in your private iCloud. Read the <a href="https://appdromeda.com/yukei/privacy/">privacy policy</a>.</p>
 </details>
 </section>
 
 <section class="card" aria-labelledby="h-contact">
 <h2 id="h-contact">Contact us</h2>
-<p>Email <a href="mailto:support@appdromeda.com">support@appdromeda.com</a>. Please include your iPhone model, its iOS version and what happened.</p>
+<p>Email <a href="mailto:support@appdromeda.com">support@appdromeda.com</a>. Please include your phone model, its iOS or Android version and what happened.</p>
 </section>
 </main>
 <footer>
